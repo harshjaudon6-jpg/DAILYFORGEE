@@ -77,3 +77,10 @@ The mobile bottom navigation bar now has a transparent background with no blur o
 - Updated new-install default theme to Obsidian Crimson to align with the DAYFORGE Japanese red-sun identity.
 - Existing installations retain their selected theme and local data.
 - Updated PWA metadata and service-worker cache version.
+
+
+## DAYFORGE 3.2 — mobile layout hotfix
+- Fixed mobile viewport and content width constraints.
+- Forced dashboard cards and the welcome panel to use the full available screen width.
+- Restored the intended two-column stat cards and single-column dashboard layout on narrow screens.
+- Updated service-worker cache to v32.

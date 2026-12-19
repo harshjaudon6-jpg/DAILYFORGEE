@@ -189,6 +189,43 @@ body{font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased;text-ren
 }
 @media(prefers-reduced-motion:reduce){.task,.card,.btn{transition:none!important}}
 
+
+/* DAYFORGE 3.2 — harden viewport sizing on mobile browsers */
+html,body{width:100%;min-width:0;max-width:100%;margin:0;overflow-x:hidden}
+.app{display:block;width:100%;min-width:0;max-width:100%}
+.main{width:calc(100% - 252px);min-width:0;max-width:none}
+#view{display:block;width:100%;min-width:0;max-width:100%}
+#view>*{min-width:0;max-width:100%}
+#view .grid{width:100%;min-width:0}
+#view .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+#view .dashboard-grid{grid-template-columns:minmax(0,1.6fr) minmax(270px,1fr)}
+#view .welcome-panel{width:100%;min-width:0}
+#view .welcome-copy{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){
+ .main{width:calc(100% - 220px);margin-left:220px;max-width:none}
+ #view .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #view .dashboard-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:650px){
+ html,body,.app{width:100%!important;min-width:0!important;max-width:100%!important}
+ .main{display:block!important;position:relative!important;left:auto!important;right:auto!important;
+   width:100%!important;min-width:0!important;max-width:100%!important;margin:0!important;
+   padding:15px 14px calc(112px + env(safe-area-inset-bottom))!important}
+ #view{width:100%!important;min-width:0!important;max-width:100%!important}
+ #view .stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+ #view .stats>.card{width:auto!important;min-width:0!important;max-width:none!important}
+ #view .dashboard-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important}
+ #view .dashboard-grid>.card{width:100%!important;min-width:0!important}
+ #view .welcome-panel{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;min-width:0!important}
+ #view .welcome-copy,#view .quick-actions{width:100%;min-width:0}
+ #view .quick-actions{display:flex;flex-wrap:wrap}
+ #view .quick-actions .btn{flex:1 1 90px;min-width:0}
+ .mobile-top{width:100%;min-width:0}
+ .mobile-top .brand{min-width:0}
+ .mobile-top .brand-logo{width:39px;height:39px}
+ .mobile-nav{width:100%;max-width:100%;left:0;right:0}
+}
+
 </style>
 </head>
 <body>
