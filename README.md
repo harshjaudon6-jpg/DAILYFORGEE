@@ -59,3 +59,21 @@ Completed daily tasks now replace the check-in checkbox with a completed mark an
 
 ## DAYFORGE 2.5
 The mobile bottom navigation bar now has a transparent background with no blur or opaque panel fill, allowing the page background to show through.
+
+
+## DAYFORGE 3.0 — usability and performance update
+- Refined responsive spacing, touch targets, focus visibility and reduced-motion behavior.
+- Added task search and status filters to the Daily Planner.
+- Improved focus timer pause/resume and preset switching behavior.
+- Improved backup restore validation and nested-state normalization.
+- Corrected challenge day display before the configured start date.
+- Preserved local-first storage, existing data key, themes, and transparent mobile navigation.
+
+
+## DAYFORGE 3.1 — Professional UI release
+- Reworked visual hierarchy, typography, spacing, navigation and component styling.
+- Added a dashboard welcome panel with quick links to the planner, focus timer and fitness log.
+- Refined mobile navigation while preserving its transparent background.
+- Updated new-install default theme to Obsidian Crimson to align with the DAYFORGE Japanese red-sun identity.
+- Existing installations retain their selected theme and local data.
+- Updated PWA metadata and service-worker cache version.
