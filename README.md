@@ -51,3 +51,11 @@ This is a static personal-use app. Keep backups before changing browsers/devices
 
 ## DAYFORGE brand update (2.2)
 The app now uses the Japanese enso / red sun / torii emblem in its header and app icon. An Obsidian Crimson theme has also been added to complement the new black, ivory and crimson identity. Existing themes and local data storage are retained.
+
+
+## DAYFORGE 2.4 task completion UI
+Completed daily tasks now replace the check-in checkbox with a completed mark and status label. An Undo action remains available if a task was checked by mistake.
+
+
+## DAYFORGE 2.5
+The mobile bottom navigation bar now has a transparent background with no blur or opaque panel fill, allowing the page background to show through.
